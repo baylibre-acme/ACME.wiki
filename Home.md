@@ -4,6 +4,8 @@ This page contains basic documentation for the BayLibre Another-Cute-Measurement
 
 Please note, that the project itself is still work-in-progress and the software suite should be treated as a Proof-of-Concept.
 
+Please visit the BayLibre Product Page for more Informations about the ACME capes and probes : http://baylibre.com/acme
+
 ## What is it?
 
 Part of the Baylibre Team has been dealing with power measurements and optimizations for many years, accumulating frustrations by all the limited and/or adhoc solutions that were available:
