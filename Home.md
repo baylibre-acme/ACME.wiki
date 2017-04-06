@@ -107,6 +107,12 @@ Please refer to : [https://github.com/baylibre-acme/ACME#experimental-features](
 
 A Yocto SDK Toolchain is provided since the b2 release, please refer to : [github.com/baylibre-acme/ACME/wiki/ACME-Yocto-SDK](https://github.com/baylibre-acme/ACME/wiki/ACME-Yocto-SDK)
 
+## pyacmegraph Instructions
+
+A new graphical tool has been backed by the BayLibre team to visualize and save power metering.
+
+Please refer to : https://github.com/baylibre-acme/pyacmegraph
+
 ## CLI Usage Instructions ##
 
 The experimental Network CLI is available at [acme-cli](https://github.com/baylibre-acme/acme-cli)
