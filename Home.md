@@ -51,9 +51,6 @@ The ACME initiative is completely **open source**, from HW to SW drivers and app
     * Standard ACME Probe Connector (free of charge)
     * Scalable HW design to reduce cost
 
-## HW Schematics
-
-ACME Cape and Probes HW schematics may be downloaded from this [link](http://wiki.baylibre.com/lib/exe/fetch.php?media=acme:schematics_reva.tar.gz).
 
 ## Pre-Built SDCard Images
 
@@ -72,6 +69,31 @@ Using a system on the same local LAN network with Avahi or Bonjour installed, te
 ```
 $ ping baylibre-acme.local
 ```
+
+## pyacmegraph Instructions
+
+A new graphical tool has been backed by the BayLibre team to visualize and save power metering.
+
+Please refer to : https://github.com/baylibre-acme/pyacmegraph
+
+## CLI Usage Instructions ##
+
+The experimental Network CLI is available at [acme-cli](https://github.com/baylibre-acme/acme-cli)
+
+The pyacmed server is provided in the latest ACME Yocto based images and works with this CLI software.
+
+## Sigrok / PulseView Instructions
+
+See [libsigrok](https://github.com/baylibre-acme/libsigrok) to install and use libsigrok with IIO on your system.
+
+## iio-capture Instructions ##
+
+See [iio-capture](https://github.com/BayLibre/iio-capture) to install and use the iio-caputure tool with the ACME probes.
+
+
+## HW Schematics
+
+ACME Cape and Probes HW schematics may be downloaded from this [link](http://wiki.baylibre.com/lib/exe/fetch.php?media=acme:schematics_reva.tar.gz).
 
 ## Build Instruction
 
@@ -108,26 +130,6 @@ An USB Gadget interface with Network and Console links has been added along othe
 Please refer to : [https://github.com/baylibre-acme/ACME#experimental-features](https://github.com/baylibre-acme/ACME#experimental-features)
 
 A Yocto SDK Toolchain is provided since the b2 release, please refer to : [github.com/baylibre-acme/ACME/wiki/ACME-Yocto-SDK](https://github.com/baylibre-acme/ACME/wiki/ACME-Yocto-SDK)
-
-## pyacmegraph Instructions
-
-A new graphical tool has been backed by the BayLibre team to visualize and save power metering.
-
-Please refer to : https://github.com/baylibre-acme/pyacmegraph
-
-## CLI Usage Instructions ##
-
-The experimental Network CLI is available at [acme-cli](https://github.com/baylibre-acme/acme-cli)
-
-The pyacmed server is provided in the latest ACME Yocto based images and works with this CLI software.
-
-## Sigrok / PulseView Instructions
-
-See [libsigrok](https://github.com/baylibre-acme/libsigrok) to install and use libsigrok with IIO on your system.
-
-## iio-capture Instructions ##
-
-See [iio-capture](https://github.com/BayLibre/iio-capture) to install and use the iio-caputure tool with the ACME probes.
 
 ## Bugs & Support ##
 
