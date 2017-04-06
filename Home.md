@@ -51,7 +51,7 @@ The ACME initiative is completely **open source**, from HW to SW drivers and app
 
 ## HW Schematics
 
-ACME Cape and Probes HW schematics may be downloaded from this [http://wiki.baylibre.com/lib/exe/fetch.php?media=acme:schematics_reva.tar.gz](link).
+ACME Cape and Probes HW schematics may be downloaded from this [link](http://wiki.baylibre.com/lib/exe/fetch.php?media=acme:schematics_reva.tar.gz).
 
 ## Pre-Built SDCard Images
 
