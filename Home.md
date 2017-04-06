@@ -55,10 +55,12 @@ ACME Cape and Probes HW schematics may be downloaded from this [link](http://wik
 
 ## Pre-Built SDCard Images
 
+Download the latest release from : https://github.com/baylibre-acme/ACME/releases
+
 Simply copy the image file onto the microSD Card, under Linux run :
 
 ```
-$ xzcat acme-beaglebone-black_b1-sdcard-image.xz | sudo dd of=/dev/mmcblk0 bs=1M
+$ xzcat acme-beaglebone-black_b2-sdcard-image.xz | sudo dd of=/dev/mmcblk0 bs=1M
 ```
 
 Insert the microSD Card into the BeagleBone Black slot, (optionally) connect an Ethernet cable to a DHCP backed LAN network and power it through USB. When the LEDs blinks as an heartbeat, the system is up and running.
