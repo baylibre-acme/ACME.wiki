@@ -37,6 +37,7 @@ sudo apt-get -f install
 ```
 git clone https://github.com/baylibre-acme/bb.org-overlays -b acme-revb
 cd bb.org-overlays
+./dtc-overlay.sh
 ./install.sh
 ```
 
