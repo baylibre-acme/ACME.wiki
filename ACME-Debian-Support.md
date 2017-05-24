@@ -58,7 +58,8 @@ sudo systemctl enable pyacmed
 
 10) Install an earlier iiod
 ```
-apt install cmake libxml2-dev
+apt-get update
+apt-get install cmake libxml2-dev
 wget https://github.com/analogdevicesinc/libiio/archive/2015.2-r1.tar.gz
 tar xvfz 2015.2-r1.tar.gz
 cd libiio-2015.2-r1/
