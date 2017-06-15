@@ -32,7 +32,7 @@ sudo apt-get -f install
 
 6) Reboot
 
-7) Install the ACME overlay (if not already present, should be in /lib/firmware/ACME-revB.dtbo)
+7) (Optional: only if not already present in /lib/firmware/ACME-revB.dtbo): Install the ACME overlay
 
 ```
 git clone https://github.com/baylibre-acme/bb.org-overlays -b acme-revb
